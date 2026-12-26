@@ -50,9 +50,9 @@ Written on Christmas Eve 2026 in Wilderness, on South Africa's Garden Route, by 
 
 ## Need software built?
 
-<a href="FACEBOOK_URL"><img src="Earworm/Assets/wilderness-digital.png" alt="Wilderness Digital" width="260"></a>
+<a href="https://www.facebook.com/WildernessDigital"><img src="Earworm/Assets/wilderness-digital.png" alt="Wilderness Digital" width="260"></a>
 
-Earworm is a free taste of what **Wilderness Digital** does: custom software, apps and social-media content, made on the Garden Route for anywhere. If you need something built, [find Wilderness Digital on Facebook](FACEBOOK_URL).
+Earworm is a free taste of what **Wilderness Digital** does: custom software, apps and social-media content, made on the Garden Route for anywhere. If you need something built, [find Wilderness Digital on Facebook](https://www.facebook.com/WildernessDigital).
 
 ## License
 

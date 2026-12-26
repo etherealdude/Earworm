@@ -6,7 +6,7 @@ namespace Earworm;
 sealed class AboutForm : Form
 {
     /// <summary>Wilderness Digital's Facebook page.</summary>
-    public const string FacebookUrl = "https://www.facebook.com/"; // TODO: your page link
+    public const string FacebookUrl = "https://www.facebook.com/WildernessDigital";
 
     readonly Image logo = AppAssets.LoadImage("wilderness-digital.png");
     readonly Image worm = AppAssets.LoadImage("earworm-logo.png");
