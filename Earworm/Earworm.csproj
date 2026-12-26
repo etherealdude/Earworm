@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>Earworm</RootNamespace>
+    <AssemblyName>Earworm</AssemblyName>
+    <ApplicationIcon>Assets\earworm.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WPF projects drop this implicit using; we need it for Path/File. -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\wilderness-digital.png" LogicalName="Earworm.Assets.wilderness-digital.png" />
+    <EmbeddedResource Include="Assets\splash.png" LogicalName="Earworm.Assets.splash.png" />
+    <EmbeddedResource Include="Assets\earworm.ico" LogicalName="Earworm.Assets.earworm.ico" />
+    <EmbeddedResource Include="Assets\earworm-logo.png" LogicalName="Earworm.Assets.earworm-logo.png" />
+  </ItemGroup>
+
+</Project>
